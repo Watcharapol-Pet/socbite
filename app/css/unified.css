@@ -129,3 +129,6 @@ html,body{overscroll-behavior:none}
 .pack-retry svg{transition:transform .4s}
 .pack-retry:hover svg{transform:rotate(-180deg)}
 .pack-broken[hidden]{display:none}
+
+/* เลขรุ่นแอป (หน้าฉัน · ตั้งค่าครู) */
+.app-ver{margin:4px 0 0;text-align:center;font-size:13px;color:var(--mut,#8a9385);letter-spacing:.02em}
