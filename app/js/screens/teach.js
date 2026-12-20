@@ -1,5 +1,5 @@
 // แดชบอร์ดครู (?teacher): ภาพรวม · นักเรียน · ผลสอบ · ตั้งค่า · ข้อมูลอยู่ในหน่วยความจำเท่านั้น ไม่เก็บลงเครื่อง
-import { CREDIT, VERSION } from '../config.js';
+import { stamp } from '../config.js';
 import { L } from '../lang.js';
 import { soundButton } from '../sound-button.js';
 import { h, icon, biting, waiting } from '../ui.js';
@@ -432,7 +432,7 @@ export async function openTeach({ view, first, sample, out }) {
         choose('รับข้อมูลการเรียน', 'ปิดเมื่อจบภาคเรียน คำตอบใหม่จะไม่เข้าชีต', 'open', YN)),
       careBox(),
       h('button', { type: 'button', class: 'btn2', onclick: leave }, 'ออกจากระบบครู'),
-      h('p', { class: 'app-ver' }, `Ver. ${VERSION} · ${L(CREDIT.th, CREDIT.en)}`)];
+      h('p', { class: 'app-ver' }, stamp(L(false, true)))];
   }
 
   const SCREENS = { view: overview, people, tests, set: settings };

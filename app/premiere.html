@@ -798,4 +798,4 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
---><script type=module>import{VERSION,CREDIT}from'./js/config.js';const ver=()=>document.getElementById('ver').textContent='Ver. '+VERSION+' · '+(document.documentElement.lang==='en'?CREDIT.en:CREDIT.th);ver();new MutationObserver(ver).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})</script>
+--><script type=module>import{stamp}from'./js/config.js';const ver=()=>document.getElementById('ver').textContent=stamp(document.documentElement.lang==='en');ver();new MutationObserver(ver).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})</script>
