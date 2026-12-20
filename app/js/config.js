@@ -2,5 +2,6 @@
 export const DEMO = false;
 // เลขรุ่นแอป แสดงที่หน้าลูกโลก หน้าฉัน และหน้าตั้งค่าของครู · ขึ้นเว็บรอบใหม่ให้เปลี่ยนที่นี่ที่เดียว
 export const VERSION = '2.2 · 20 ธ.ค. 69';
+export const CREDIT = 'Crafted by ครูเอฟ × AI';
 // ลิงก์ตัวกลางรับข้อมูล (Apps Script ในบัญชีโรงเรียนของครู) ไม่ใช่ลิงก์ชีต เปิดเผยได้
 export const API = 'https://script.google.com/macros/s/AKfycbyWvVcuJpkcWD8SGUtxMMrnq2_NbKU_VJl5Qv6hxGgtpUukdb-J7_prZRip6LWzcVT9/exec';
