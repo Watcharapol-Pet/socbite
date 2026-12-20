@@ -33,7 +33,7 @@ export function meScreen({ units, me, who, toLogin, clips, repaint }) {
     sounds(),
     h('button', { type: 'button', class: 'btn2', onclick: () => { location.hash = '#home'; setTimeout(() => welcome(true), 500); } }, L('ดูวิธีใช้แอปอีกครั้ง', 'Show the app tour')),
     who?.exit ?? h('button', { type: 'button', class: 'btn2', onclick: toLogin }, DEMO ? L('ออกจากรุ่นทดลอง','Leave the demo') : L('เข้าสู่ระบบ','Sign in')),
-    h('p', { class: 'app-ver' }, stamp(L(false, true))));
+    h('p', { class: 'app-ver' }, stamp(L(false, true))[0], h('span', { class: 'v' }, stamp(L(false, true))[1])));
 }
 
 function sounds() {

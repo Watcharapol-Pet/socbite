@@ -432,7 +432,7 @@ export async function openTeach({ view, first, sample, out }) {
         choose('รับข้อมูลการเรียน', 'ปิดเมื่อจบภาคเรียน คำตอบใหม่จะไม่เข้าชีต', 'open', YN)),
       careBox(),
       h('button', { type: 'button', class: 'btn2', onclick: leave }, 'ออกจากระบบครู'),
-      h('p', { class: 'app-ver' }, stamp(L(false, true)))];
+      h('p', { class: 'app-ver' }, stamp(L(false, true))[0], h('span', { class: 'v' }, stamp(L(false, true))[1]))];
   }
 
   const SCREENS = { view: overview, people, tests, set: settings };

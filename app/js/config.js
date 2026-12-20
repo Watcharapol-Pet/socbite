@@ -4,6 +4,6 @@ export const DEMO = false;
 export const VERSION = '2.2';
 export const RELEASED = '20 Dec 2026';
 // บรรทัดท้ายแอป เช่น © 2026 SocBite · ครูเอฟ × AI · v2.2 (20 Dec 2026)
-export const stamp = (en) => `© ${RELEASED.slice(-4)} SocBite · ${en ? 'Kruaef' : 'ครูเอฟ'} × AI · v${VERSION} (${RELEASED})`;
+export const stamp = (en) => [`© ${RELEASED.slice(-4)} SocBite · ${en ? 'Kruaef' : 'ครูเอฟ'} × AI · `, `v${VERSION} (${RELEASED})`];   // [ข้อความ, เลขรุ่น (เรืองแสงจาง ๆ)]
 // ลิงก์ตัวกลางรับข้อมูล (Apps Script ในบัญชีโรงเรียนของครู) ไม่ใช่ลิงก์ชีต เปิดเผยได้
 export const API = 'https://script.google.com/macros/s/AKfycbyWvVcuJpkcWD8SGUtxMMrnq2_NbKU_VJl5Qv6hxGgtpUukdb-J7_prZRip6LWzcVT9/exec';

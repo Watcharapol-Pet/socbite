@@ -132,3 +132,4 @@ html,body{overscroll-behavior:none}
 
 /* เลขรุ่นแอป (หน้าฉัน · ตั้งค่าครู) */
 .app-ver{margin:4px 0 0;text-align:center;font-size:12px;line-height:1.6;white-space:nowrap;color:var(--mut,#8a9385);letter-spacing:.02em}
+.app-ver .v{color:rgba(182,255,0,.62);text-shadow:0 0 6px rgba(182,255,0,.32)}
